@@ -1,175 +1,153 @@
 
-<!𝔻𝕆ℂ𝕋𝕐ℙ𝔼 𝕙𝕥𝕞𝕝>
-<𝕙𝕥𝕞𝕝 𝕝𝕒𝕟𝕘="𝕖𝕤">
-<𝕙𝕖𝕒𝕕>
-    <𝕞𝕖𝕥𝕒 𝕔𝕙𝕒𝕣𝕤𝕖𝕥="𝕌𝕋𝔽-𝟠">
-    <𝕞𝕖𝕥𝕒 𝕟𝕒𝕞𝕖="𝕧𝕚𝕖𝕨𝕡𝕠𝕣𝕥" 𝕔𝕠𝕟𝕥𝕖𝕟𝕥="𝕨𝕚𝕕𝕥𝕙=𝕕𝕖𝕧𝕚𝕔𝕖-𝕨𝕚𝕕𝕥𝕙, 𝕚𝕟𝕚𝕥𝕚𝕒𝕝-𝕤𝕔𝕒𝕝𝕖=𝟙.𝟘">
-    <𝕥𝕚𝕥𝕝𝕖>𝔼𝕝 ℍ𝕚𝕟𝕠𝕛𝕠 - ℙ𝕝𝕒𝕟𝕥𝕒 𝕄𝕖𝕕𝕚𝕔𝕚𝕟𝕒𝕝</𝕥𝕚𝕥𝕝𝕖>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi planta de Hinojo</title>
 
-    <𝕤𝕥𝕪𝕝𝕖>
-        𝕓𝕠𝕕𝕪 {
-            𝕗𝕠𝕟𝕥-𝕗𝕒𝕞𝕚𝕝𝕪: 𝔸𝕣𝕚𝕒𝕝, 𝕤𝕒𝕟𝕤-𝕤𝕖𝕣𝕚𝕗;
-            𝕞𝕒𝕣𝕘𝕚𝕟: 𝟘;
-            𝕓𝕒𝕔𝕜𝕘𝕣𝕠𝕦𝕟𝕕-𝕔𝕠𝕝𝕠𝕣: #𝕗𝟘𝕗𝟟𝕖𝕕;
-            𝕔𝕠𝕝𝕠𝕣: #𝟛𝟜𝟜𝕓𝟛𝟞;
-        }
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f8e9;
+    color: #344b35;
+}
 
-        𝕙𝕖𝕒𝕕𝕖𝕣 {
-            𝕓𝕒𝕔𝕜𝕘𝕣𝕠𝕦𝕟𝕕-𝕔𝕠𝕝𝕠𝕣: #𝟚𝕖𝟟𝕕𝟛𝟚;
-            𝕔𝕠𝕝𝕠𝕣: 𝕨𝕙𝕚𝕥𝕖;
-            𝕥𝕖𝕩𝕥-𝕒𝕝𝕚𝕘𝕟: 𝕔𝕖𝕟𝕥𝕖𝕣;
-            𝕡𝕒𝕕𝕕𝕚𝕟𝕘: 𝟛𝟘𝕡𝕩;
-        }
+header {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
 
-        𝕟𝕒𝕧 {
-            𝕓𝕒𝕔𝕜𝕘𝕣𝕠𝕦𝕟𝕕-𝕔𝕠𝕝𝕠𝕣: #𝟙𝕓𝟝𝕖𝟚𝟘;
-            𝕡𝕒𝕕𝕕𝕚𝕟𝕘: 𝟙𝟝𝕡𝕩;
-            𝕥𝕖𝕩𝕥-𝕒𝕝𝕚𝕘𝕟: 𝕔𝕖𝕟𝕥𝕖𝕣;
-        }
+nav {
+    background: #1b5e20;
+    padding: 15px;
+    text-align: center;
+}
 
-        𝕟𝕒𝕧 𝕒 {
-            𝕔𝕠𝕝𝕠𝕣: 𝕨𝕙𝕚𝕥𝕖;
-            𝕥𝕖𝕩𝕥-𝕕𝕖𝕔𝕠𝕣𝕒𝕥𝕚𝕠𝕟: 𝕟𝕠𝕟𝕖;
-            𝕞𝕒𝕣𝕘𝕚𝕟: 𝟙𝟘𝕡𝕩;
-            𝕗𝕠𝕟𝕥-𝕨𝕖𝕚𝕘𝕙𝕥: 𝕓𝕠𝕝𝕕;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
 
-        𝕤𝕖𝕔𝕥𝕚𝕠𝕟 {
-            𝕓𝕒𝕔𝕜𝕘𝕣𝕠𝕦𝕟𝕕-𝕔𝕠𝕝𝕠𝕣: 𝕨𝕙𝕚𝕥𝕖;
-            𝕞𝕒𝕣𝕘𝕚𝕟: 𝟚𝟘𝕡𝕩;
-            𝕡𝕒𝕕𝕕𝕚𝕟𝕘: 𝟚𝟝𝕡𝕩;
-            𝕓𝕠𝕣𝕕𝕖𝕣-𝕣𝕒𝕕𝕚𝕦𝕤: 𝟙𝟚𝕡𝕩;
-        }
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 850px;
+    box-shadow: 0 3px 10px #c5d5c0;
+}
 
-        𝕙𝟚 {
-            𝕔𝕠𝕝𝕠𝕣: #𝟚𝕖𝟟𝕕𝟛𝟚;
-        }
+h2 {
+    color: #2e7d32;
+}
 
-        𝕗𝕠𝕠𝕥𝕖𝕣 {
-            𝕓𝕒𝕔𝕜𝕘𝕣𝕠𝕦𝕟𝕕-𝕔𝕠𝕝𝕠𝕣: #𝟚𝕖𝟟𝕕𝟛𝟚;
-            𝕔𝕠𝕝𝕠𝕣: 𝕨𝕙𝕚𝕥𝕖;
-            𝕥𝕖𝕩𝕥-𝕒𝕝𝕚𝕘𝕟: 𝕔𝕖𝕟𝕥𝕖𝕣;
-            𝕡𝕒𝕕𝕕𝕚𝕟𝕘: 𝟚𝟘𝕡𝕩;
-        }
-    </𝕤𝕥𝕪𝕝𝕖>
-</𝕙𝕖𝕒𝕕>
+img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
+}
 
-<𝕓𝕠𝕕𝕪>
+footer {
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
 
-<𝕙𝕖𝕒𝕕𝕖𝕣>
-    <𝕙𝟙>𝔼𝕝 ℍ𝕚𝕟𝕠𝕛𝕠</𝕙𝟙>
-    <𝕡>𝕌𝕟𝕒 𝕡𝕝𝕒𝕟𝕥𝕒 𝕒𝕣𝕠𝕞𝕒́𝕥𝕚𝕔𝕒 𝕔𝕠𝕟 𝕦𝕤𝕠𝕤 𝕥𝕣𝕒𝕕𝕚𝕔𝕚𝕠𝕟𝕒𝕝𝕖𝕤</𝕡>
-</𝕙𝕖𝕒𝕕𝕖𝕣>
+<body>
 
-<𝕟𝕒𝕧>
-    <𝕒 𝕙𝕣𝕖𝕗="#𝕕𝕖𝕤𝕔𝕣𝕚𝕡𝕔𝕚𝕠𝕟">𝔻𝕖𝕤𝕔𝕣𝕚𝕡𝕔𝕚𝕠́𝕟</𝕒>
-    <𝕒 𝕙𝕣𝕖𝕗="#𝕔𝕒𝕣𝕒𝕔𝕥𝕖𝕣𝕚𝕤𝕥𝕚𝕔𝕒𝕤">ℂ𝕒𝕣𝕒𝕔𝕥𝕖𝕣𝕚́𝕤𝕥𝕚𝕔𝕒𝕤</𝕒>
-    <𝕒 𝕙𝕣𝕖𝕗="#𝕦𝕤𝕠𝕤">𝕌𝕤𝕠𝕤</𝕒>
-    <𝕒 𝕙𝕣𝕖𝕗="#𝕔𝕦𝕝𝕥𝕚𝕧𝕠">ℂ𝕦𝕝𝕥𝕚𝕧𝕠</𝕒>
-    <𝕒 𝕙𝕣𝕖𝕗="#𝕖𝕩𝕡𝕖𝕣𝕚𝕖𝕟𝕔𝕚𝕒𝕤">𝔼𝕩𝕡𝕖𝕣𝕚𝕖𝕟𝕔𝕚𝕒𝕤</𝕒>
-    <𝕒 𝕙𝕣𝕖𝕗="#𝕔𝕠𝕟𝕔𝕝𝕦𝕤𝕚𝕠𝕟">ℂ𝕠𝕟𝕔𝕝𝕦𝕤𝕚𝕠́𝕟</𝕒>
-</𝕟𝕒𝕧>
+<header>
+    <h1>🌿 Mi planta de Hinojo 🌿</h1>
+    <p>Una planta aromática con usos tradicionales</p>
+</header>
 
-<𝕤𝕖𝕔𝕥𝕚𝕠𝕟 𝕚𝕕="𝕕𝕖𝕤𝕔𝕣𝕚𝕡𝕔𝕚𝕠𝕟">
-    <𝕙𝟚>¿ℚ𝕦𝕖́ 𝕖𝕤 𝕖𝕝 𝕙𝕚𝕟𝕠𝕛𝕠?</𝕙𝟚>
+<nav>
+    <a href="#descripcion">Descripción</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#usos">Usos</a>
+    <a href="#cultivo">Cultivo</a>
+    <a href="#conclusion">Conclusión</a>
+</nav>
 
-    <𝕡>
-        𝔼𝕝 𝕙𝕚𝕟𝕠𝕛𝕠 𝕖𝕤 𝕦𝕟𝕒 𝕡𝕝𝕒𝕟𝕥𝕒 𝕒𝕣𝕠𝕞𝕒́𝕥𝕚𝕔𝕒 𝕢𝕦𝕖 𝕤𝕖 𝕔𝕒𝕣𝕒𝕔𝕥𝕖𝕣𝕚𝕫𝕒 𝕡𝕠𝕣 𝕤𝕦
-        𝕠𝕝𝕠𝕣 𝕡𝕒𝕣𝕖𝕔𝕚𝕕𝕠 𝕒𝕝 𝕒𝕟𝕚́𝕤, 𝕤𝕦𝕤 𝕙𝕠𝕛𝕒𝕤 𝕕𝕖𝕝𝕘𝕒𝕕𝕒𝕤 𝕪 𝕤𝕦𝕤 𝕡𝕖𝕢𝕦𝕖𝕟̃𝕒𝕤
-        𝕗𝕝𝕠𝕣𝕖𝕤 𝕒𝕞𝕒𝕣𝕚𝕝𝕝𝕒𝕤. 𝔼𝕤 𝕦𝕟𝕒 𝕡𝕝𝕒𝕟𝕥𝕒 𝕢𝕦𝕖 𝕤𝕖 𝕦𝕥𝕚𝕝𝕚𝕫𝕒 𝕖𝕟 𝕝𝕒 𝕔𝕠𝕔𝕚𝕟𝕒
-        𝕪 𝕥𝕒𝕞𝕓𝕚𝕖́𝕟 𝕖𝕟 𝕝𝕒 𝕞𝕖𝕕𝕚𝕔𝕚𝕟𝕒 𝕥𝕣𝕒𝕕𝕚𝕔𝕚𝕠𝕟𝕒𝕝.
-    </𝕡>
+<section id="descripcion">
+    <h2>¿Qué es el hinojo?</h2>
+    <p>
+    El hinojo es una planta aromática conocida por su olor
+    agradable y su sabor parecido al anís. Su nombre
+    científico es Foeniculum vulgare y pertenece a la
+    familia Apiaceae.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Foeniculum_vulgare_001.JPG" alt="Planta de hinojo">
+</section>
 
-    <𝕡>
-        𝕊𝕦 𝕟𝕠𝕞𝕓𝕣𝕖 𝕔𝕚𝕖𝕟𝕥𝕚́𝕗𝕚𝕔𝕠 𝕖𝕤 𝔽𝕠𝕖𝕟𝕚𝕔𝕦𝕝𝕦𝕞 𝕧𝕦𝕝𝕘𝕒𝕣𝕖 𝕪 𝕡𝕖𝕣𝕥𝕖𝕟𝕖𝕔𝕖
-        𝕒 𝕝𝕒 𝕗𝕒𝕞𝕚𝕝𝕚𝕒 𝔸𝕡𝕚𝕒𝕔𝕖𝕒𝕖.
-    </𝕡>
-</𝕤𝕖𝕔𝕥𝕚𝕠𝕟>
+<section id="caracteristicas">
+    <h2>Características</h2>
+    <ul>
+        <li>Tiene hojas verdes y delgadas.</li>
+        <li>Produce pequeñas flores amarillas.</li>
+        <li>Puede alcanzar aproximadamente dos metros.</li>
+        <li>Tiene un aroma parecido al anís.</li>
+        <li>Crece mejor en lugares soleados.</li>
+    </ul>
+</section>
 
-<𝕤𝕖𝕔𝕥𝕚𝕠𝕟 𝕚𝕕="𝕔𝕒𝕣𝕒𝕔𝕥𝕖𝕣𝕚𝕤𝕥𝕚𝕔𝕒𝕤">
-    <𝕙𝟚>ℂ𝕒𝕣𝕒𝕔𝕥𝕖𝕣𝕚́𝕤𝕥𝕚𝕔𝕒𝕤 𝕕𝕖𝕝 𝕙𝕚𝕟𝕠𝕛𝕠</𝕙𝟚>
+<section id="usos">
+    <h2>Usos tradicionales</h2>
+    <p>
+    El hinojo se utiliza en la cocina para dar sabor a
+    diferentes alimentos. También se ha empleado
+    tradicionalmente en infusiones. Estos usos no
+    sustituyen un tratamiento médico.
+    </p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Fennel_seeds.jpg" alt="Semillas de hinojo">
+</section>
 
-    <𝕦𝕝>
-        <𝕝𝕚>𝔼𝕤 𝕦𝕟𝕒 𝕡𝕝𝕒𝕟𝕥𝕒 𝕒𝕣𝕠𝕞𝕒́𝕥𝕚𝕔𝕒.</𝕝𝕚>
-        <𝕝𝕚>𝕊𝕦𝕤 𝕙𝕠𝕛𝕒𝕤 𝕤𝕠𝕟 𝕧𝕖𝕣𝕕𝕖𝕤 𝕪 𝕞𝕦𝕪 𝕕𝕖𝕝𝕘𝕒𝕕𝕒𝕤.</𝕝𝕚>
-        <𝕝𝕚>ℙ𝕣𝕠𝕕𝕦𝕔𝕖 𝕡𝕖𝕢𝕦𝕖𝕟̃𝕒𝕤 𝕗𝕝𝕠𝕣𝕖𝕤 𝕒𝕞𝕒𝕣𝕚𝕝𝕝𝕒𝕤.</𝕝𝕚>
-        <𝕝𝕚>ℙ𝕦𝕖𝕕𝕖 𝕒𝕝𝕔𝕒𝕟𝕫𝕒𝕣 𝕒𝕡𝕣𝕠𝕩𝕚𝕞𝕒𝕕𝕒𝕞𝕖𝕟𝕥𝕖 𝕕𝕠𝕤 𝕞𝕖𝕥𝕣𝕠𝕤 𝕕𝕖 𝕒𝕝𝕥𝕦𝕣𝕒.</𝕝𝕚>
-        <𝕝𝕚>𝕋𝕚𝕖𝕟𝕖 𝕦𝕟 𝕒𝕣𝕠𝕞𝕒 𝕪 𝕤𝕒𝕓𝕠𝕣 𝕡𝕒𝕣𝕖𝕔𝕚𝕕𝕠 𝕒𝕝 𝕒𝕟𝕚́𝕤.</𝕝𝕚>
-        <𝕝𝕚>ℙ𝕦𝕖𝕕𝕖 𝕔𝕣𝕖𝕔𝕖𝕣 𝕖𝕟 𝕝𝕦𝕘𝕒𝕣𝕖𝕤 𝕤𝕠𝕝𝕖𝕒𝕕𝕠𝕤.</𝕝𝕚>
-    </𝕦𝕝>
-</𝕤𝕖𝕔𝕥𝕚𝕠𝕟>
+<section id="cultivo">
+    <h2>¿Cómo se cultiva?</h2>
+    <ol>
+        <li>Conseguir semillas de hinojo.</li>
+        <li>Preparar tierra fértil.</li>
+        <li>Sembrar las semillas.</li>
+        <li>Regar moderadamente.</li>
+        <li>Colocar la planta donde reciba luz solar.</li>
+        <li>Retirar las hierbas que impidan su crecimiento.</li>
+    </ol>
+</section>
 
-<𝕤𝕖𝕔𝕥𝕚𝕠𝕟 𝕚𝕕="𝕦𝕤𝕠𝕤">
-    <𝕙𝟚>𝕌𝕤𝕠𝕤 𝕥𝕣𝕒𝕕𝕚𝕔𝕚𝕠𝕟𝕒𝕝𝕖𝕤 𝕕𝕖𝕝 𝕙𝕚𝕟𝕠𝕛𝕠</𝕙𝟚>
+<section>
+    <h2>Cuidados de la planta</h2>
+    <p>
+    Necesita luz solar, tierra con buen drenaje y riego
+    moderado. Es importante evitar que la tierra permanezca
+    demasiado húmeda.
+    </p>
+</section>
 
-    <𝕡>
-        𝔼𝕝 𝕙𝕚𝕟𝕠𝕛𝕠 𝕤𝕖 𝕦𝕥𝕚𝕝𝕚𝕫𝕒 𝕥𝕣𝕒𝕕𝕚𝕔𝕚𝕠𝕟𝕒𝕝𝕞𝕖𝕟𝕥𝕖 𝕡𝕒𝕣𝕒 𝕒𝕪𝕦𝕕𝕒𝕣 𝕔𝕠𝕟
-        𝕞𝕠𝕝𝕖𝕤𝕥𝕚𝕒𝕤 𝕕𝕚𝕘𝕖𝕤𝕥𝕚𝕧𝕒𝕤, 𝕔𝕠𝕞𝕠 𝕝𝕒 𝕤𝕖𝕟𝕤𝕒𝕔𝕚𝕠́𝕟 𝕕𝕖 𝕚𝕟𝕗𝕝𝕒𝕞𝕒𝕔𝕚𝕠́𝕟
-        𝕪 𝕝𝕠𝕤 𝕘𝕒𝕤𝕖𝕤. 𝕋𝕒𝕞𝕓𝕚𝕖́𝕟 𝕤𝕖 𝕦𝕥𝕚𝕝𝕚𝕫𝕒 𝕖𝕟 𝕒𝕝𝕘𝕦𝕟𝕒𝕤 𝕡𝕣𝕖𝕡𝕒𝕣𝕒𝕔𝕚𝕠𝕟𝕖𝕤
-        𝕔𝕒𝕤𝕖𝕣𝕒𝕤 𝕡𝕒𝕣𝕒 𝕝𝕒 𝕥𝕠𝕤.
-    </𝕡>
+<section id="conclusion">
+    <h2>Conclusión</h2>
+    <p>
+    El hinojo es una planta interesante porque tiene
+    diferentes usos en la alimentación y forma parte
+    de la medicina tradicional. Conocer sus características
+    y cuidados nos ayuda a valorar la naturaleza y las
+    plantas que nos rodean.
+    </p>
+</section>
 
-    <𝕡>
-        𝔼𝕟 𝕝𝕒 𝕔𝕠𝕔𝕚𝕟𝕒, 𝕤𝕦𝕤 𝕙𝕠𝕛𝕒𝕤, 𝕥𝕒𝕝𝕝𝕠𝕤 𝕪 𝕤𝕖𝕞𝕚𝕝𝕝𝕒𝕤 𝕤𝕖 𝕦𝕥𝕚𝕝𝕚𝕫𝕒𝕟
-        𝕡𝕒𝕣𝕒 𝕕𝕒𝕣 𝕤𝕒𝕓𝕠𝕣 𝕒 𝕕𝕚𝕗𝕖𝕣𝕖𝕟𝕥𝕖𝕤 𝕒𝕝𝕚𝕞𝕖𝕟𝕥𝕠𝕤, 𝕔𝕠𝕞𝕠 𝕤𝕠𝕡𝕒𝕤,
-        𝕖𝕟𝕤𝕒𝕝𝕒𝕕𝕒𝕤 𝕪 𝕘𝕦𝕚𝕤𝕠𝕤.
-    </𝕡>
+<footer>
+    <p>Proyecto escolar: Mi planta de Hinojo 🌿</p>
+    <p>Elaborado con dedicación</p>
+</footer>
 
-    <𝕡>
-        𝔼𝕤𝕥𝕠𝕤 𝕦𝕤𝕠𝕤 𝕥𝕣𝕒𝕕𝕚𝕔𝕚𝕠𝕟𝕒𝕝𝕖𝕤 𝕟𝕠 𝕤𝕦𝕤𝕥𝕚𝕥𝕦𝕪𝕖𝕟 𝕝𝕒 𝕒𝕥𝕖𝕟𝕔𝕚𝕠́𝕟
-        𝕞𝕖́𝕕𝕚𝕔𝕒 𝕟𝕚 𝕘𝕒𝕣𝕒𝕟𝕥𝕚𝕫𝕒𝕟 𝕣𝕖𝕤𝕦𝕝𝕥𝕒𝕕𝕠𝕤.
-    </𝕡>
-</𝕤𝕖𝕔𝕥𝕚𝕠𝕟>
-
-<𝕤𝕖𝕔𝕥𝕚𝕠𝕟 𝕚𝕕="𝕔𝕦𝕝𝕥𝕚𝕧𝕠">
-    <𝕙𝟚>¿ℂ𝕠́𝕞𝕠 𝕤𝕖 𝕔𝕦𝕝𝕥𝕚𝕧𝕒 𝕖𝕝 𝕙𝕚𝕟𝕠𝕛𝕠?</𝕙𝟚>
-
-    <𝕡>
-        𝔼𝕝 𝕙𝕚𝕟𝕠𝕛𝕠 𝕡𝕦𝕖𝕕𝕖 𝕔𝕦𝕝𝕥𝕚𝕧𝕒𝕣𝕤𝕖 𝕖𝕟 𝕛𝕒𝕣𝕕𝕚𝕟𝕖𝕤 𝕠 𝕞𝕒𝕔𝕖𝕥𝕒𝕤 𝕘𝕣𝕒𝕟𝕕𝕖𝕤.
-        ℙ𝕒𝕣𝕒 𝕔𝕣𝕖𝕔𝕖𝕣 𝕟𝕖𝕔𝕖𝕤𝕚𝕥𝕒 𝕝𝕦𝕫 𝕤𝕠𝕝𝕒𝕣, 𝕤𝕦𝕖𝕝𝕠 𝕢𝕦𝕖 𝕡𝕖𝕣𝕞𝕚𝕥𝕒 𝕖𝕝
-        𝕕𝕣𝕖𝕟𝕒𝕛𝕖 𝕕𝕖𝕝 𝕒𝕘𝕦𝕒 𝕪 𝕔𝕦𝕚𝕕𝕒𝕕𝕠𝕤 𝕔𝕠𝕟𝕤𝕥𝕒𝕟𝕥𝕖𝕤.
-    </𝕡>
-
-    <𝕦𝕝>
-        <𝕝𝕚>ℂ𝕠𝕝𝕠𝕔𝕒𝕣 𝕝𝕒𝕤 𝕤𝕖𝕞𝕚𝕝𝕝𝕒𝕤 𝕖𝕟 𝕥𝕚𝕖𝕣𝕣𝕒.</𝕝𝕚>
-        <𝕝𝕚>ℙ𝕣𝕠𝕔𝕦𝕣𝕒𝕣 𝕢𝕦𝕖 𝕣𝕖𝕔𝕚𝕓𝕒 𝕤𝕦𝕗𝕚𝕔𝕚𝕖𝕟𝕥𝕖 𝕝𝕦𝕫 𝕤𝕠𝕝𝕒𝕣.</𝕝𝕚>
-        <𝕝𝕚>ℝ𝕖𝕘𝕒𝕣 𝕞𝕠𝕕𝕖𝕣𝕒𝕕𝕒𝕞𝕖𝕟𝕥𝕖.</𝕝𝕚>
-        <𝕝𝕚>𝔼𝕧𝕚𝕥𝕒𝕣 𝕢𝕦𝕖 𝕝𝕒 𝕥𝕚𝕖𝕣𝕣𝕒 𝕡𝕖𝕣𝕞𝕒𝕟𝕖𝕫𝕔𝕒 𝕕𝕖𝕞𝕒𝕤𝕚𝕒𝕕𝕠 𝕙𝕦́𝕞𝕖𝕕𝕒.</𝕝𝕚>
-        <𝕝𝕚>ℝ𝕖𝕥𝕚𝕣𝕒𝕣 𝕝𝕒𝕤 𝕞𝕒𝕝𝕒𝕤 𝕙𝕚𝕖𝕣𝕓𝕒𝕤 𝕢𝕦𝕖 𝕔𝕣𝕖𝕫𝕔𝕒𝕟 𝕔𝕖𝕣𝕔𝕒.</𝕝𝕚>
-    </𝕦𝕝>
-</𝕤𝕖𝕔𝕥𝕚𝕠𝕟>
-
-<𝕤𝕖𝕔𝕥𝕚𝕠𝕟 𝕚𝕕="𝕖𝕩𝕡𝕖𝕣𝕚𝕖𝕟𝕔𝕚𝕒𝕤">
-    <𝕙𝟚>𝔼𝕩𝕡𝕖𝕣𝕚𝕖𝕟𝕔𝕚𝕒𝕤 𝕪 𝕔𝕠𝕟𝕠𝕔𝕚𝕞𝕚𝕖𝕟𝕥𝕠𝕤 𝕡𝕠𝕡𝕦𝕝𝕒𝕣𝕖𝕤</𝕙𝟚>
-
-    <𝕡>
-        𝔸𝕝𝕘𝕦𝕟𝕒𝕤 𝕡𝕖𝕣𝕤𝕠𝕟𝕒𝕤 𝕔𝕠𝕟𝕠𝕔𝕖𝕟 𝕖𝕝 𝕙𝕚𝕟𝕠𝕛𝕠 𝕡𝕠𝕣 𝕝𝕒𝕤 𝕣𝕖𝕔𝕠𝕞𝕖𝕟𝕕𝕒𝕔𝕚𝕠𝕟𝕖𝕤
-        𝕕𝕖 𝕤𝕦𝕤 𝕗𝕒𝕞𝕚𝕝𝕚𝕒𝕣𝕖𝕤, 𝕢𝕦𝕚𝕖𝕟𝕖𝕤 𝕥𝕣𝕒𝕕𝕚𝕔𝕚𝕠𝕟𝕒𝕝𝕞𝕖𝕟𝕥𝕖 𝕝𝕠 𝕙𝕒𝕟
-        𝕦𝕥𝕚𝕝𝕚𝕫𝕒𝕕𝕠 𝕖𝕟 𝕚𝕟𝕗𝕦𝕤𝕚𝕠𝕟𝕖𝕤 𝕠 𝕔𝕠𝕞𝕠 𝕚𝕟𝕘𝕣𝕖𝕕𝕚𝕖𝕟𝕥𝕖 𝕕𝕖 𝕒𝕝𝕚𝕞𝕖𝕟𝕥𝕠𝕤.
-    </𝕡>
-
-    <𝕡>
-        𝔼𝕤𝕥𝕒𝕤 𝕖𝕩𝕡𝕖𝕣𝕚𝕖𝕟𝕔𝕚𝕒𝕤 𝕗𝕠𝕣𝕞𝕒𝕟 𝕡𝕒𝕣𝕥𝕖 𝕕𝕖 𝕝𝕠𝕤 𝕔𝕠𝕟𝕠𝕔𝕚𝕞𝕚𝕖𝕟𝕥𝕠𝕤
-        𝕡𝕠𝕡𝕦𝕝𝕒𝕣𝕖𝕤 𝕤𝕠𝕓𝕣𝕖 𝕝𝕒𝕤 𝕡𝕝𝕒𝕟𝕥𝕒𝕤, 𝕡𝕖𝕣𝕠 𝕟𝕠 𝕥𝕠𝕕𝕒𝕤 𝕙𝕒𝕟 𝕤𝕚𝕕𝕠
-        𝕔𝕠𝕞𝕡𝕣𝕠𝕓𝕒𝕕𝕒𝕤 𝕔𝕚𝕖𝕟𝕥𝕚́𝕗𝕚𝕔𝕒𝕞𝕖𝕟𝕥𝕖.
-    </𝕡>
-</𝕤𝕖𝕔𝕥𝕚𝕠𝕟>
-
-<𝕤𝕖𝕔𝕥𝕚𝕠𝕟 𝕚𝕕="𝕔𝕠𝕟𝕔𝕝𝕦𝕤𝕚𝕠𝕟">
-    <𝕙𝟚>ℂ𝕠𝕟𝕔𝕝𝕦𝕤𝕚𝕠́𝕟</𝕙𝟚>
-
-    <𝕡>
-        𝔼𝕝 𝕙𝕚𝕟𝕠𝕛𝕠 𝕖𝕤 𝕦𝕟𝕒 𝕡𝕝𝕒𝕟𝕥𝕒 𝕚𝕟𝕥𝕖𝕣𝕖𝕤𝕒𝕟𝕥𝕖 𝕡𝕠𝕣𝕢𝕦𝕖 𝕥𝕚𝕖𝕟𝕖 𝕕𝕚𝕗𝕖𝕣𝕖𝕟𝕥𝕖𝕤
-        𝕦𝕤𝕠𝕤 𝕒𝕝𝕚𝕞𝕖𝕟𝕥𝕚𝕔𝕚𝕠𝕤 𝕪 𝕥𝕣𝕒𝕕𝕚𝕔𝕚𝕠𝕟𝕒𝕝𝕖𝕤. ℂ𝕠𝕟𝕠𝕔𝕖𝕣 𝕤𝕦𝕤 𝕔𝕒𝕣𝕒𝕔𝕥𝕖𝕣𝕚́𝕤𝕥𝕚𝕔𝕒𝕤,
-        𝕤𝕦 𝕔𝕦𝕝𝕥𝕚𝕧𝕠 𝕪 𝕤𝕦𝕤 𝕦𝕤𝕠𝕤 𝕟𝕠𝕤 𝕡𝕖𝕣𝕞𝕚𝕥𝕖 𝕒𝕡𝕣𝕖𝕟𝕕𝕖𝕣 𝕞𝕒́𝕤 𝕤𝕠𝕓𝕣𝕖 𝕝𝕒
-        𝕟𝕒𝕥𝕦𝕣𝕒𝕝𝕖𝕫𝕒 𝕪 𝕝𝕒 𝕚𝕞𝕡𝕠𝕣𝕥𝕒𝕟𝕔𝕚𝕒 𝕕𝕖 𝕝𝕒𝕤 𝕡𝕝𝕒𝕟𝕥𝕒𝕤 𝕖𝕟 𝕟𝕦𝕖𝕤𝕥𝕣𝕒 𝕧𝕚𝕕𝕒.
-    </𝕡>
-</𝕤𝕖𝕔𝕥𝕚𝕠𝕟>
-
-<𝕗𝕠𝕠𝕥𝕖𝕣>
-    <𝕡>ℙ𝕣𝕠𝕪𝕖𝕔𝕥𝕠 𝕖𝕤𝕔𝕠𝕝𝕒𝕣 𝕤𝕠𝕓𝕣𝕖 𝕖𝕝 𝕙𝕚𝕟𝕠𝕛𝕠</𝕡>
-    <𝕡>ℕ𝕠𝕞𝕓𝕣𝕖 𝕔𝕚𝕖𝕟𝕥𝕚́𝕗𝕚𝕔𝕠: 𝔽𝕠𝕖𝕟𝕚𝕔𝕦𝕝𝕦𝕞 𝕧𝕦𝕝𝕘𝕒𝕣𝕖</𝕡>
-</𝕗𝕠𝕠𝕥𝕖𝕣>
-
-</𝕓𝕠𝕕𝕪>
-</𝕙𝕥𝕞𝕝>
+</body>
+</html>
